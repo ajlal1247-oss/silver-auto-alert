@@ -2,7 +2,7 @@ name: Silver Auto Alert
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes
+    - cron: "*/45 * * * *"   # every 45 minutes
   workflow_dispatch:        # manual run button
 
 jobs:
