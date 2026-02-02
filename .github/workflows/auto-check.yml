@@ -1,0 +1,14 @@
+name: Silver Auto Alert
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 minutes
+  workflow_dispatch:        # manual run button
+
+jobs:
+  run-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call Cloudflare Worker
+        run: |
+          curl -s https://silver-status-bot.ajlal1247.workers.dev/check
